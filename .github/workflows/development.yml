@@ -39,7 +39,7 @@ jobs:
         fi
     - name: Build Android Debug
       continue-on-error: true
-      run: ./gradlew :composeApp:assembleDebug
+      run: ./gradlew :composeApp:assembleDebug -Pmicyou.androidCompat=api21
     - name: Prepare Android Artifact
       continue-on-error: true
       run: |
